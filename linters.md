@@ -19,7 +19,6 @@ Om ESLint te configureren heb ik twee bestanden aangemaakt, dit zijn .eslintigno
 Dit bestand maak je om te zorgen dat dat eslint niet ik elke node_module en map gaat kijken en je niet 7000 errors terug krijgt. Ik heb de volgende regels aan dit bestand toegevoegd:
 
 ```
-// .eslintignore file
 /node_modules
 ```
 
