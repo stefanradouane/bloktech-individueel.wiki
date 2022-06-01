@@ -16,11 +16,12 @@ Dit is het kleurenpalet dat ik heb gebruikt, ik heb de kleuren voor de volgende 
 ## Logo
 
 Dit is het logo op groot formaat
-<img width="749" alt="logo-sounder" src="https://user-images.githubusercontent.com/94455025/171407595-9df7190b-a78e-497a-a27c-1d2a01f0a191.png">
+
+<img width="749" alt="logo-sounder" src="https://user-images.githubusercontent.com/94455025/171407792-6207b621-f4d4-44a4-af99-a4d1b1997005.png">
 
 
 Dit is het logo op favicon formaat.
-<img width="250" alt="logo-small" src="https://user-images.githubusercontent.com/94455025/171407611-2aeea94e-3492-4336-867b-e158b5b06aef.png">
+![logoxs](https://user-images.githubusercontent.com/94455025/171407737-b35073a3-e37c-4d05-b933-d01a6fd0ee10.png)
 
 ## Font
 
