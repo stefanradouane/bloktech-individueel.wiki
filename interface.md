@@ -4,11 +4,12 @@ Om mijn concept te visualiseren heb ik eerst een lo-fi wireframe gemaakt van pap
 
 ## Lo-Fi wireframe
 
-<!-- Image Lo-fi-->
+<img width="650" alt="lo-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422734-7c069896-7e70-4f28-9cfc-89a0058320fb.png">
+
 
 ## Hi-Fi wireframe
 
-<!-- Image hifi -->
+<img width="650" alt="hi-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422748-8bd8bcb7-1eb5-42c1-aa8a-ed4052ecc485.png">
 
 ---
 
