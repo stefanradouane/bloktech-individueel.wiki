@@ -4,6 +4,6 @@ Om tot een concept te komen heb ik in miro een mindmap gemaakt. Hier heb ik een 
 
 ## Mindmap
 
-<img width="1163" alt="woordweb" src="https://user-images.githubusercontent.com/94455025/171420033-31d870b0-b894-4f1c-95bb-b21bf0a0764e.png">
+<img width="1163" alt="woordweb" src="https://user-images.githubusercontent.com/94455025/171420033-31d870b0-b894-4f1c-95bb-b21bf0a0764e.png"><br>
 
 > Vervolgens ben ik onderzoek gaan doen naar mijn doelgroep van de app: jongeren tussen 20 - 35 jaar oud, zie [Doelgroep](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
