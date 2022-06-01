@@ -2,7 +2,7 @@
 
 -   [🏠 Home](https://github.com/stefanradouane/bloktech-individueel/wiki/)
 
-## Concept // AF
+## Concept
 
 -   [💡 Ideeën & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
 -   [👤 Doelgroep](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
@@ -11,7 +11,7 @@
 -   [🖥️ Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)
 -   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 
-## Configuration // AF
+## Configuration
 
 -   [🗂️ Version Control](https://github.com/stefanradouane/bloktech-individueel/wiki/git)
 -   [💬 Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
@@ -20,19 +20,18 @@
 -   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
 -   [🏗️ Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
 
-## Server-side // AF
+## Server-side
 
 -   [🗄️ Templating engine](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
 -   [⚙️ Database structure](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
 -   [🌐 Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
 
-## Client-side
+## Client-side // Front-End Development
 
--   [🍰 Progressive Enhancement//](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
--   [🔌 API's research//](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
--   [🧩 Client-side Component//](https://github.com/stefanradouane/bloktech-individueel/wiki/component)
+-   [🍰 Progressive Enhancement/](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
+-   [🔌 API's research/](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
+-   [🧩 Client-side Component/](https://github.com/stefanradouane/bloktech-individueel/wiki/component)
 
-## Meta
+## Meta // Samenvatting project
 
--   [Feedback//](https://github.com/stefanradouane/bloktech-individueel/wiki/feedback)
--   [Process//](https://github.com/stefanradouane/bloktech-individueel/wiki/process)
+-   [Process/](https://github.com/stefanradouane/bloktech-individueel/wiki/process)
