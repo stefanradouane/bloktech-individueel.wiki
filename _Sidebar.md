@@ -1,3 +1,7 @@
+# Home
+
+-   [🏠 Home](https://github.com/stefanradouane/bloktech-individueel/wiki/)
+
 ## Concept
 
 -   [💡 Ideas & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
