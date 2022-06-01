@@ -6,6 +6,22 @@ Als code editor gebruik ik 'Visual Studio Code'. In deze editor werk ik aan vers
 
 Ik heb alle standaard thema's die Visual Studio Code heeft te bieden geprobeerd, en gekeken wat ik er van vond. Uiteindelijk heb ik er toch voor gekozen, om het thema te houden die standaard stond ingesteld, dit is he thema: Dark+ (default dark). Ik heb gekozen voor dit thema, omdat ik het al een tijdje gebruik en anders weer opnieuw moet wennen aan de verschillende kleuren die de editor geeft aan bijvoorbeeld een functie of een variabel.
 
+### Mijn huidige thema
+
+![image](https://user-images.githubusercontent.com/94455025/171412386-c652464b-989e-4bc8-a827-7a28e1306619.png)
+
+### Thema's die ik heb geprobeert
+
+![image](https://user-images.githubusercontent.com/94455025/171412413-629f4c16-904a-4f65-8b5d-527cfe54ff28.png)
+![image](https://user-images.githubusercontent.com/94455025/171412431-ca8e815f-6616-4d12-b8f8-8d63dfd4d164.png)
+
+## Font
+
+Ik heb niks gedaan met de instellingen van het font, ik heb de instellingen doorgenomen vond het wel prima zo.
+
+![image](https://user-images.githubusercontent.com/94455025/171412782-30c22cb9-6e69-46b4-a7b3-917565df435d.png)
+
+
 ### Brackets
 
 Bij dit standaard thema zijn ook alle brackets ({[]}) dezelfde kleur wit. Dit vond ik niet heel overzichtelijk, daarom heb ik een extentie gedownload in Visual Studio Code, die 'Bracket Pair Colorizer 2' heet. Om deze extentie te laten werken, moet je wel een klein beetje code in het settings.json van Visual Studio Code toevoegen. Dit kan ook via de instellingen. Ik heb zelf de kleuren van de brackets veranderd, naar opvallende kleuren, zodat ik duidelijk overzicht heb wat de verschillende scopes zijn.
