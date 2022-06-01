@@ -1,4 +1,4 @@
-# Linters & Formatters
+# 🎗️ Linters & Formatters
 
 Linters zijn er om je code te verbeteren, een linter analyseert de broncode en is op zoek naar problemen. Het voordeel van een linter is dat je minder fouten maakt & leesbare code schrijft. Linters werken goed samen met formatters, een formatter maakt je code consistent en duidelijk leesbaar het veranderd bijvoorbeeld alle spaties hetzelfde of het maakt alle quotes hetzelfde.
 

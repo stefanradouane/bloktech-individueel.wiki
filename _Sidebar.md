@@ -6,7 +6,7 @@
 
 -   [💡 Ideas & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
 -   [👤 Target Audience](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
--   [Job Stories](https://github.com/stefanradouane/bloktech-individueel/wiki/story)
+-   [🗣️ Job Stories](https://github.com/stefanradouane/bloktech-individueel/wiki/story)
 -   [🔑 Requirements](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements)
 -   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 -   [🖥️ Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)
@@ -14,9 +14,9 @@
 ## Configuration
 
 -   [🗂️ Version Control](https://github.com/stefanradouane/bloktech-individueel/wiki/git)
--   [Local Dev Environment](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
+-   [Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
 -   [Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
--   [Linters and Standards](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
+-   [Linters and Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
 -   [Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
 
 ## Server-side
