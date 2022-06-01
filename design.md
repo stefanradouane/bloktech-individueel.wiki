@@ -6,7 +6,7 @@ Bij het maken van de app heb ik een stijlgids gebruikt, in deze stijlgids staat 
 
 Dit is het kleurenpalet dat ik heb gebruikt, ik heb de kleuren voor de volgende elementen gebruikt.
 
--   Primaire kleur `#1ba745` : Logo, buttons, tekst & illustraties
+-   Primaire kleur ![#1ba745](https://via.placeholder.com/15/1ba745/000000?text=+): Logo, buttons, tekst & illustraties
 -   Secundaire kleur #000000 : Header & buttons
 -   Waarschuwingskleur #f6a316 : Errormessages & buttons
 -   Achtergrond kleur #050505 : Achtergrond
