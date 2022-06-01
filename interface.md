@@ -1,11 +1,10 @@
-# Interface
+# 🖥️ Interface
 
 Om mijn concept te visualiseren heb ik eerst een lo-fi wireframe gemaakt van papieren schetsen. Dit heeft mij een duidelijk beeld gegeven van hoe ik de app voor ogen heb. Na het maken van de papieren schetsen heb ik in miro hi-fi wireframe gemaakt. Uiteindelijk heb ik de app ook gemaakt aan de hand van dit hi-fi wireframe.
 
 ## Lo-Fi wireframe
 
 <img width="650" alt="lo-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422734-7c069896-7e70-4f28-9cfc-89a0058320fb.png">
-
 
 ## Hi-Fi wireframe
 
