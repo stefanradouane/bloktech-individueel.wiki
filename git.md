@@ -1,4 +1,4 @@
-# Version Control
+# 🗂️ Version Control
 
 Voor mijn project ga ik Git & github gebruiken als version control. Je kunt via Git gemakkelijk bestanden versturen naar Github via de terminal. Op het moment dat je via git iets verstuurd naar github maak je in principe een nieuwe versie, mocht je een stuk code kapot maken in een nieuwere versie dan kan je gemakkelijk terugkijken naar een versie waar de code het nog wel deed. Ik moet er alleen nog op letten dat ik vaker iets opsla in github, zodat ik meer versies heb. Ik ben geneigd om per mijlpaal een versie op te slaan, terwijl ik eigenlijk na elke kleine verandering een versie moet maken.
 
@@ -10,7 +10,7 @@ Met git kun je dus verschillende versies creeëren, en bestanden van github down
 
 2. `git commit -m "bericht"` // Dit command gebruik je om een commit in github te maken. Bij een commit zet je ook een message, dit is meestal een logische naam van wat je daadwerkelijk hebt veranderd.
 
-3. `git push` // Dit command gebruik je om alles naar github te versturen, en het opslaan te voltooien
+3. `git push` // Dit command gebruik je om alles naar github te versturen, en het opslaan te voltooien.
 
 ## Branches
 

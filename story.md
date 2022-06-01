@@ -1,4 +1,4 @@
-# Job Story
+# 🗣️ Job Story
 
 Ik heb totaal 5 job stories bedacht, voor de fictieve persoon 'Thomas'.
 

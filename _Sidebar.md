@@ -7,7 +7,7 @@
 -   [💡 Ideas & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
 -   [👤 Doelgroep](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
 -   [🗣️ Job Stories](https://github.com/stefanradouane/bloktech-individueel/wiki/story)
--   [🔑 Requirements](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements)
+-   [🔑 Requirement list](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements)
 -   [🖥️ Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)
 -   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 
