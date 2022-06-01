@@ -11,7 +11,6 @@ Ik heb alle standaard thema's die Visual Studio Code heeft te bieden geprobeerd,
 Bij dit standaard thema zijn ook alle brackets ({[]}) dezelfde kleur wit. Dit vond ik niet heel overzichtelijk, daarom heb ik een extentie gedownload in Visual Studio Code, die 'Bracket Pair Colorizer 2' heet. Om deze extentie te laten werken, moet je wel een klein beetje code in het settings.json van Visual Studio Code toevoegen. Dit kan ook via de instellingen. Ik heb zelf de kleuren van de brackets veranderd, naar opvallende kleuren, zodat ik duidelijk overzicht heb wat de verschillende scopes zijn.
 
 ```JSON
-// settings.json file
 "bracket-pair-colorizer-2.colorMode":"Consecutive",
 "bracket-pair-colorizer-2.depreciation-notice": false,
 "bracket-pair-colorizer-2.colors": [
