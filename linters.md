@@ -25,9 +25,53 @@ Dit bestand maak je om te zorgen dat dat eslint niet ik elke node_module en map 
 
 #### .eslintrc.json
 
-In dit bestand heb ik de regels van ESLint bepaald. Deze zijn regels zijn bijvoorbeeld alleen maar dubbele quotes & altijd alinea's. Ik heb hieronder een screenshot gezet van het complete bestand.
+In dit bestand heb ik de regels van ESLint bepaald. Deze zijn regels zijn bijvoorbeeld alleen maar dubbele quotes & altijd alinea's. Ik heb hieronder de volledige code uit dit bestand toegevoegd.
 
-<!-- Foto .eslintrc.json -->
+```JSON
+{
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es2021": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+        "ecmaVersion": "latest"
+    },
+    "rules": {
+        "indent": [
+            "error",
+            "tab"
+        ],
+        "linebreak-style": [
+            "error",
+            "unix"
+        ],
+        "quotes": [
+            "error",
+            "double"
+        ],
+        "semi": [
+            "error",
+            "always"
+        ]
+    }
+}
+```
+
+#### Gebruik ESLint
+
+Om daadwerkelijk ESLint ook te kunnen gebruiken heb ik in het package.json bestand een lint script toegevoegd. Dit kun je uitvoeren door `npm run lint` in de terminal te typen. De code wat ik aan het package.json bestand heb toegevoegd is:
+
+```json
+{
+	"scripts": {
+		"lint": "eslint --fix ./"
+	}
+}
+```
+
+> Omdat ik --fix heb toegevoegd aan het script worden automatisch de foutmeldingen opgelost.
 
 ### JSHint
 
