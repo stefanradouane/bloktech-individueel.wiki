@@ -48,8 +48,7 @@ ZSH_THEME="fino"
 
 -   `npm start` // Dit command voert het "start" script uit, in mijn geval is dit "node server.js". Om dit command te laten werken moet er wel een start script worden toegevoegd aan het package.json bestand.
 
-```
-// package.json file
+```JSON
 "scripts": {
     "start": "node server.js"
     }
@@ -57,8 +56,7 @@ ZSH_THEME="fino"
 
 -   `npm run dev` // Dit command voert het script uit met de developer opties, in mijn geval is dat nodemon dit is een node_module die de server automatisch opnieuw opstart na een 'save' die je maakt. Om dit command te laten werken moet er wel een dev script worden toegevoegd aan het package.json bestand.
 
-```
-// package.json file
+```JSON
 "scripts": {
     "dev": "nodemon server.js"
     }
@@ -66,8 +64,7 @@ ZSH_THEME="fino"
 
 -   `npm run lint` // Dit command voert eslint uit dit command heb ik gebruikt mijn javascript bestanden dezelfde stijl te geven, daarnaast heb ik aan dit command meegegeven dat hij automatisch alles moet gaan opruimen. Om dit command te laten werken moet er wel een lint script worden toegevoegd aan het package.json bestand. Hoe ik eslint volledig heb gebruikt leg ik later uit bij [Linters & Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters).
 
-```
-// package.json file
+```JSON
 "scripts": {
     "lint": "eslint --fix ./"
     }
@@ -75,8 +72,7 @@ ZSH_THEME="fino"
 
 -   `npm run gulp` // Dit command voert mijn gulpfile.js uit, in dit bestand heb ik geprogrammeerd dat mijn style.scss wordt veranderd in een style.css bestand. Om dit command te laten werken moet er wel een gulp script worden toegevoegd aan het package.json bestand. Hoe ik gulp volledig heb gebruikt leg ik later uit bij [Build Tools](https://github.com/stefanradouane/bloktech-individueel/wiki/build).
 
-```
-// package.json file
+```JSON
 "scripts": {
     "gulp": "gulp"
     }
