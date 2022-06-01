@@ -20,11 +20,11 @@
 -   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
 -   [🏗️ Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
 
-## Server-side //
+## Server-side // AF
 
--   [🗄️ Templating engine /](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
--   [⚙️ Database structure /](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
--   [Methods//](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
+-   [🗄️ Templating engine](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
+-   [⚙️ Database structure](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
+-   [🌐 Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
 
 ## Client-side
 

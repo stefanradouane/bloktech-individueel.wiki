@@ -1,6 +1,4 @@
-# Templating
-
-Write about your templating engine.
+# 🗄️ Templating engine
 
 Nu ik de express server werkend heb is het de bedoeling dat ik dynamische html pagina's ga maken samen met een templating engine. Ik heb gekeken naar template engines: PUG & EJS. Ik zal hier nu mijn uiteidelijke keuze toelichten.
 

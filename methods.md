@@ -1,4 +1,4 @@
-# HTTP methods
+# 🌐 HTTP methods
 
 Er zijn verschillende HTTP methods die je kunt gebruiken om informatie naar de server toe te sturen. Ik heb van deze methoden een aantal gebruikt, dit zijn: **POST**, **GET** & **DELETE**. Je kunt met al deze methods een verzoek doen, ik zal alle verzoeken bespreken.
 
