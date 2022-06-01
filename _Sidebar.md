@@ -24,7 +24,7 @@
 
 -   [🗄️ Templating engine /](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
 -   [⚙️ Database structure /](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
--   [⚙️ Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
+-   [Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
 
 ## Client-side
 
