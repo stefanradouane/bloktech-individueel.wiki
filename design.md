@@ -13,6 +13,8 @@ Dit is het kleurenpalet dat ik heb gebruikt, ik heb de kleuren voor de volgende 
 -   Dislike kleur #ff0000 : Dislike-button
 -   Witte kleur #ffffff : Tekst
 
+<img width="655" alt="kleurenpalet" src="https://user-images.githubusercontent.com/94455025/171422367-73cb5c87-77d3-4060-9e59-dda124ed8b49.png">
+
 ## Logo
 
 Dit is het logo op groot formaat
