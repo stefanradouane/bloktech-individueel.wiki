@@ -22,10 +22,11 @@ Dit is het logo op groot formaat
 
 Dit is het logo op favicon formaat.
 
-<img width="100" alt="logo-sounder" src="https://user-images.githubusercontent.com/94455025/171407737-b35073a3-e37c-4d05-b933-d01a6fd0ee10.png">
+<img width="50" alt="logoxs" src="https://user-images.githubusercontent.com/94455025/171407737-b35073a3-e37c-4d05-b933-d01a6fd0ee10.png">
 
 ## Font
 
 De app gebruikt het font Arial, ik heb van dit font regular, italic & bold gebruikt.
+<img width="200" alt="font-use" src="https://user-images.githubusercontent.com/94455025/171408191-4a5177d0-fc30-4002-b311-6679f65a8b31.png">
 
 <!-- Foto font -->
