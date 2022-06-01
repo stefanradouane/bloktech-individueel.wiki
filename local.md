@@ -42,7 +42,7 @@ Bij dit standaard thema zijn ook alle brackets ({[]}) dezelfde kleur wit. Dit vo
 
 ## Extenties
 
-Daarnaast heb ik nog een aantal andere extenties geinstalleerd. Dit zijn:
+Daarnaast heb ik een aantal andere extenties geinstalleerd. Dit zijn:
 
 1. Bracket Pair Colorizer 2 // Uitgelegd bij het thema hierboven.
 2. Prettier // Ik heb Prettier gebruikt, dit leg ik verder uit bij [Linters & Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters).
