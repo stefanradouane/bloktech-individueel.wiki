@@ -14,10 +14,10 @@
 ## Configuration
 
 -   [🗂️ Version Control](https://github.com/stefanradouane/bloktech-individueel/wiki/git)
--   [Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
--   [Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
+-   [💬 Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
+-   [🧮 Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
 -   [🎗️ Linters and Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
--   [Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
+-   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
 
 ## Server-side
 
@@ -28,7 +28,7 @@
 
 -   [🍰 Progressive Enhancement](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
 -   [🔌 API's research](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
--   [Client-side Component](https://github.com/stefanradouane/bloktech-individueel/wiki/component)
+-   [🧩 Client-side Component](https://github.com/stefanradouane/bloktech-individueel/wiki/component)
 
 ## Meta
 

@@ -1,4 +1,4 @@
-# 💻 Terminal
+# 🧮 Terminal
 
 De terminal is een CLI (command-line-interface) dit is een interface dat volledig bestaat uit tekst, je vult er commands in en die bevatten opdrachten. Elke computer heeft een terminal, daarnaast kan de terminal ook een losse app zijn, bijvoorbeeld in de Visual Studio Code zit een ingebouwde terminal. Ik gebruik deze terminal zelf ook, omdat je zo gemakkelijk de terminal naast de code hebt.
 

@@ -1,4 +1,4 @@
-# Text Editor
+# 💬 Text Editor
 
 Als code editor gebruik ik 'Visual Studio Code'. In deze editor werk ik aan verschillende bestands extenties. Ik vind Visual Studio Code een handige app waar je veel thema's en extenties kunt toevoegen. Ik heb onderzoek gedaan naar verschillende thema's, en naar een aantal extenties.
 
@@ -10,9 +10,8 @@ Ik heb alle standaard thema's die Visual Studio Code heeft te bieden geprobeerd,
 
 <img width="537" alt="Schermafbeelding 2022-05-09 om 10 04 25" src="https://user-images.githubusercontent.com/94455025/171413042-8fd32f3b-9906-4433-a784-048f1fe2e642.png">
 
-
-
 ### Thema's die ik heb geprobeert
+
 <img width="49%" alt="Schermafbeelding 2022-05-09 om 10 09 06" src="https://user-images.githubusercontent.com/94455025/171413075-135abaf6-8777-4b66-b5a3-7204f9da82e5.png">
 <img width="49%" alt="Schermafbeelding 2022-05-09 om 10 09 36" src="https://user-images.githubusercontent.com/94455025/171413092-fb6bf350-683b-4d38-919c-0f8b61338146.png">
 

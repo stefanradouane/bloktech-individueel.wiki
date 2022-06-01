@@ -1,4 +1,4 @@
-# Deployment
+# 📡 Deployment
 
 Uiteindelijk moet de applicatie ook online staan, zodat iedereen het kan zien. Als de website online staan kun je met een echt url de website bezoeken in plaats van dat je localhost:3000 gebruikt. Bij het kiezen van een host heb ik gekeken naar de voordelen en nadelen van Heroku en DigitalOcean.
 
