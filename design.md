@@ -17,7 +17,9 @@ Dit is het kleurenpalet dat ik heb gebruikt, ik heb de kleuren voor de volgende 
 
 Dit is het logo op groot formaat
 
-<img width="749" alt="logo-sounder" src="https://user-images.githubusercontent.com/94455025/171407792-6207b621-f4d4-44a4-af99-a4d1b1997005.png">
+
+![logosounder](https://user-images.githubusercontent.com/94455025/171407872-7de9a90a-4397-45b1-a03c-f62cccba2cb6.png)
+
 
 
 Dit is het logo op favicon formaat.
