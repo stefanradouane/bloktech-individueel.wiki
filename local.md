@@ -38,7 +38,7 @@ Bij dit standaard thema zijn ook alle brackets ({[]}) dezelfde kleur wit. Dit vo
 "bracket-pair-colorizer-2.showBracketsInRuler": true
 ```
 
-SS editor before & after brackets
+<img width="428" alt="image" src="https://user-images.githubusercontent.com/94455025/171413581-ab413da1-764f-415f-8b1e-b719bde068fb.png">
 
 ## Extenties
 
@@ -47,10 +47,3 @@ Daarnaast heb ik nog een aantal andere extenties geinstalleerd. Dit zijn:
 1. Bracket Pair Colorizer 2 // Uitgelegd bij het thema hierboven.
 2. Prettier // Ik heb Prettier gebruikt, dit leg ik verder uit bij [Linters & Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters).
 3. Live Server // Met deze extentie kun je een 'live server' maken van de html pagina bijvoorbeeld. Ik heb deze extentie tijdens dit project niet gebruikt, omdat ik zelf een server heb gemaakt met node.js. Deze extentie gebruik ik, zodat ik een localhost server kan gebruiken en ik niet de bestandsextentie hoef op te zoeken in de browser.
-
--   What code editor do you use and why? Tried any different editor?
--   What themes and fonts are you using and why?
--   Do you use any specific extensions that you find handy?
--   Did you tweak your settings.json in your code editor do enable / disable features?
--   Do you have any custom dotfiles?
--   Did you change your CLI (shell), change your prompt, create aliases?
