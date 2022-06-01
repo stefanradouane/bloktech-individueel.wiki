@@ -8,8 +8,8 @@
 -   [👤 Doelgroep](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
 -   [🗣️ Job Stories](https://github.com/stefanradouane/bloktech-individueel/wiki/story)
 -   [🔑 Requirements](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements)
--   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 -   [🖥️ Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)
+-   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 
 ## Configuration
 
