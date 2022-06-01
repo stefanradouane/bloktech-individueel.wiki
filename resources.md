@@ -1,65 +1,17 @@
-# Resources
+<!--  -->
 
-> Bronnen in APA stijl maken
+## Bronnen
 
-Hier zal ik per onderdeel van mijn wiki aangeven welke bronnen ik heb gebruikt.
+-   Bron: []()
+-   Bron: []()
+-   Bron: []()
+<!--  -->
 
-## Concept
+### Bronnen toevoegen bij:
 
-### Doelgroep
-
-bron doelgroep = https://www.businessinsider.com/why-we-stop-discovering-new-music-around-age-30-2018-6?international=true&r=US&IR=T
-
-bron foto studenten = https://ed.stanford.edu/news/national-study-high-school-students-digital-skills-paints-worrying-portrait-stanford
-
-### Job Story
-
-bron jobstories = https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
-
-### Requirement list
-
-Bron Methode requirement list = https://cmdmethods.nl/cards/stepping-stones/requirement-list
-
-Bron Methode MoSCoWs = https://en.wikipedia.org/wiki/MoSCoW_method
-
-### Interface
-
-Bron Wireframe = https://www.usability.gov/how-to-and-tools/methods/wireframing.html
-
-### Design & Styling
-
-Bron style guide = https://www.launch-marketing.com/style-guide-important-brand-identity/
-
-## Configuration
-
-### Version Control
-
-Bron commands GIT = https://developer.ibm.com/tutorials/d-learn-workings-git/
-
-### Text Editor
-
-Bron Bracket Pair Color = https://digitaldrummerj.me/vscode-bracket-pair-colorization/
-
-### Terminal
-
-bron Oh My ZSH = https://ohmyz.sh/
-
-Video toturial = https://www.youtube.com/watch?v=Lq5Sg-n6G6U&t=320s
-
-### Linters & Formatters
-
-bron testim = https://testim.io/blog/eslint-vs-jshint/
-
-bron ESLint
-
-bron JSHint
-
-bron Prettier
-
-bron beautify.
-
-### Deployment
-
-bron digitalocean = https://www.digitalocean.com/
-bron heroku = https://www.heroku.com/what
-bron heroku vs digitalocean = https://blog.back4app.com/digitalocean-vs-heroku/
+1. Progressive enhancement
+    - Bron: [Wat is Progressive Enhancement](https://medium.com/no-divide/the-power-of-progressive-enhancement-98738766b009)
+2. API
+    - Bron: [Video Spotify API](https://www.youtube.com/watch?v=0dmS0He_czs&t=563s)
+    - Bron: [Documentatie Spotify API](https://developer.spotify.com/documentation/web-api/)
+3. Client-Side Components

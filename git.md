@@ -15,3 +15,9 @@ Met git kun je dus verschillende versies creeëren, en bestanden van github down
 ## Branches
 
 Op Github heb je iets dat branches heet. Dat zijn eigenlijk verschillende takken van je repository. Omdat dit project individueel is heb ik dit niet gebruikt, want ik hoefde niks van iemand anders te mergen (het ophalen van bestanden en deze met andere te overwriten). Het lijkt mij wel handig om dit te gebruiken als we straks in teamverband te werk gaan.
+
+---
+
+## Bronnen
+
+-   Bron: [Git Commands](https://developer.ibm.com/tutorials/d-learn-workings-git/)

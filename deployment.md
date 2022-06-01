@@ -13,3 +13,11 @@ Uiteindelijk moet de applicatie ook online staan, zodat iedereen het kan zien. A
 ## Keuze
 
 Ik ga uiteindelijk werken met Heroku, omdat meer klasgenoten het gebruiken en er een integratie is met git. Dit maakt het voor mij gemakkelijk om het te uploaden op Heroku.
+
+---
+
+## Bronnen
+
+-   Bron: [DigitalOcean](https://www.digitalocean.com/)
+-   Bron: [Heroku](https://www.heroku.com/what)
+-   Bron: [DigitalOcean vs Heroku](https://blog.back4app.com/digitalocean-vs-heroku/)

@@ -30,3 +30,9 @@ Dit is het logo op favicon formaat.
 De app gebruikt het font Arial, ik heb van dit font regular, italic & bold gebruikt.
 
 <img width="300" alt="font-use" src="https://user-images.githubusercontent.com/94455025/171408191-4a5177d0-fc30-4002-b311-6679f65a8b31.png">
+
+---
+
+## Bronnen
+
+-   Bron: [Style Guide](https://www.launch-marketing.com/style-guide-important-brand-identity/)

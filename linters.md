@@ -8,7 +8,7 @@ Linters zijn er om je code te verbeteren, een linter analyseert de broncode en i
 
 Ik heb deze linter gedownload met npm. Ik heb het opgeslagen als devDependency, omdat je ESLint alleen maar gebruikt om de code te analyseren.
 
-```zs
+```zsh
 npm install eslint --save-dev
 ```
 
@@ -97,3 +97,15 @@ Naast de instellingen in het settings.json bestand kan je ook een .prettierrc be
   "useTabs": true
 }
 ```
+
+---
+
+## Bronnen
+
+-   Bron: [What is a linter and why your team should use it?](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
+-   Bron: [Why neem code formatters](http://www.newforms-tech.com/products/jindent/why-code-formatters)
+-   Bron: [ESLint vs JSHint](https://testim.io/blog/eslint-vs-jshint/)
+-   Bron: [ESLint](https://eslint.org/)
+-   Bron: [JSHint](https://jshint.com/)
+-   Bron: [Prettier](https://prettier.io/)
+-   Bron: [Beatify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)

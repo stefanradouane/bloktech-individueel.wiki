@@ -119,3 +119,10 @@ app.delete("/logout", function (req, res, next) {
 ```
 
 Het is nu mogelijk om uit te loggen met de methode delete.
+
+---
+
+## Bronnen
+
+-   Bron: [HTTP methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+-   Bron: [Video passport.js en method-override](https://www.youtube.com/watch?v=-RCnNyD0L-s)

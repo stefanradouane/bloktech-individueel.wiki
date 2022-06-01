@@ -23,10 +23,14 @@ Nu ik de express server werkend heb is het de bedoeling dat ik dynamische html p
 
 ## Keuze
 
-Mijn keuze gaat naar EJS. Ik kies EJS, omdat de syntax op javascript lijkt en het gemakkelijk is om te leren. Ik vond daarnaast ook [een super handige guide](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-1-configuring-with-server-js) voor EJS die ik heb gebruikt bij het maken van de pagina's.
+Mijn keuze gaat naar EJS. Ik kies EJS, omdat de syntax op javascript lijkt en het gemakkelijk is om te leren. Ik vond daarnaast ook een handige guide voor EJS die ik heb gebruikt bij het maken van de pagina's.
+
+---
 
 ## Bronnen
 
-bron super handige guide https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-1-configuring-with-server-js
-bron pro's en con's EJS https://www.slant.co/options/184/~ejs-review
-bron pro's en con's EJS vs PUG https://www.saashub.com/compare-ejs-vs-pug
+-   Bron: [Een handige guide voor EJS](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-1-configuring-with-server-js)
+-   Bron: [PUG](https://pugjs.org/api/getting-started.html)
+-   Bron: [EJS](https://ejs.co/)
+-   Bron: [EJS reviw](https://www.slant.co/options/184/~ejs-review)
+-   Bron: [PUG vs EJS](https://www.saashub.com/compare-ejs-vs-pug)

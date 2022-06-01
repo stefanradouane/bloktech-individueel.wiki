@@ -46,3 +46,11 @@ Daarnaast heb ik een aantal andere extenties geinstalleerd. Dit zijn:
 1. Bracket Pair Colorizer 2 // Uitgelegd bij het thema hierboven.
 2. Prettier // Ik heb Prettier gebruikt, dit leg ik verder uit bij [Linters & Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters).
 3. Live Server // Met deze extentie kun je een 'live server' maken van de html pagina bijvoorbeeld. Ik heb deze extentie tijdens dit project niet gebruikt, omdat ik zelf een server heb gemaakt met node.js. Deze extentie gebruik ik, zodat ik een localhost server kan gebruiken en ik niet de bestandsextentie hoef op te zoeken in de browser.
+
+---
+
+## Bronnen
+
+-   Bron: [Bracket Pair Colorizer 2](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2)
+-   Bron: [Prettier](https://prettier.io/)
+-   Bron: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)

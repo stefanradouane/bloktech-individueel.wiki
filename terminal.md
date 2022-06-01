@@ -81,3 +81,12 @@ ZSH_THEME="fino"
     "gulp": "gulp"
     }
 ```
+
+---
+
+## Bronnen
+
+-   Bron: [Oh My ZSH](https://ohmyz.sh/)
+-   Bron: [Torurial: Setup Oh My ZSH](https://www.youtube.com/watch?v=Lq5Sg-n6G6U&t=320s)
+-   Bron: [Terminal commands](https://www.techrepublic.com/article/16-terminal-commands-every-user-should-know/)
+-   Bron: [NPM Cheatsheet](https://www.freecodecamp.org/news/npm-cheat-sheet-most-common-commands-and-nvm/)

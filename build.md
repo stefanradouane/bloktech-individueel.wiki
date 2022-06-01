@@ -69,3 +69,13 @@ exports.default = series(style, watchTask);
 ```
 
 exports.default betekend dat het wordt toegevoegd aan het default command van gulp dit is `gulp`. Series combineert functies tot een grote functie die achter elkaar worden uitgevoerd. Als je nu het gulpfile.js opslaat en `gulp` in de terminal typt zal gulp het style.scss bestand gaan 'watchen' op veranderingen en automatisch opslaan als style.css.
+
+---
+
+## Bronnen
+
+-   Bron: [gulp](https://gulpjs.com/)
+-   Bron: [sass](https://sass-lang.com/)
+-   Bron: [gulp-sass](https://www.npmjs.com/package/gulp-sass)
+-   Bron: [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
+-   Bron: [gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)

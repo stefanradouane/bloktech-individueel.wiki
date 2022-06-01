@@ -10,6 +10,10 @@ Om mijn concept te visualiseren heb ik eerst een lo-fi wireframe gemaakt van pap
 
 <img width="650" alt="hi-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422748-8bd8bcb7-1eb5-42c1-aa8a-ed4052ecc485.png">
 
+> Na het maken van de wireframes heb ik een [Stijlguide](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
+
 ---
 
-Na het maken van de wireframes heb ik een [Stijlguide](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
+## Bronnen
+
+-   Bron: [Wireframe](https://www.usability.gov/how-to-and-tools/methods/wireframing.html)

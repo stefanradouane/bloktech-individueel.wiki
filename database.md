@@ -35,3 +35,10 @@ De structuur van deze database is 1 object van de huidige toplijst. Deze collect
     }
 ]
 ```
+
+---
+
+## Bronnen
+
+-   Bron: [MongoDB](https://www.mongodb.com/)
+-   Bron: [MongoDB Node Driver Documentation](https://www.mongodb.com/docs/drivers/node/current/)
