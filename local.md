@@ -8,19 +8,19 @@ Ik heb alle standaard thema's die Visual Studio Code heeft te bieden geprobeerd,
 
 ### Mijn huidige thema
 
-![image](https://user-images.githubusercontent.com/94455025/171412386-c652464b-989e-4bc8-a827-7a28e1306619.png)
+<img width="537" alt="Schermafbeelding 2022-05-09 om 10 04 25" src="https://user-images.githubusercontent.com/94455025/171413042-8fd32f3b-9906-4433-a784-048f1fe2e642.png">
+
+
 
 ### Thema's die ik heb geprobeert
-
-![image](https://user-images.githubusercontent.com/94455025/171412413-629f4c16-904a-4f65-8b5d-527cfe54ff28.png)
-![image](https://user-images.githubusercontent.com/94455025/171412431-ca8e815f-6616-4d12-b8f8-8d63dfd4d164.png)
+<img width="569" alt="Schermafbeelding 2022-05-09 om 10 09 06" src="https://user-images.githubusercontent.com/94455025/171413075-135abaf6-8777-4b66-b5a3-7204f9da82e5.png">
+<img width="555" alt="Schermafbeelding 2022-05-09 om 10 09 36" src="https://user-images.githubusercontent.com/94455025/171413092-fb6bf350-683b-4d38-919c-0f8b61338146.png">
 
 ## Font
 
 Ik heb niks gedaan met de instellingen van het font, ik heb de instellingen doorgenomen vond het wel prima zo.
 
-![image](https://user-images.githubusercontent.com/94455025/171412782-30c22cb9-6e69-46b4-a7b3-917565df435d.png)
-
+<img width="639" alt="Schermafbeelding 2022-05-09 om 10 15 11" src="https://user-images.githubusercontent.com/94455025/171413161-65f7f750-7a43-483b-82a1-b369a9664ebe.png">
 
 ### Brackets
 
