@@ -10,7 +10,7 @@ Ik heb totaal 5 job stories bedacht, voor de fictieve persoon 'Thomas'.
 
 Ik heb besloten om met job story 1 door te gaan, omdat dit de hoofdfunctie is van de app. Muziek opslaan in je 'likelijst', en later terug vinden. Bij de job stories heb ik requirements bedacht, de requirements heb ik wel bedacht voor alle 5 de job stories. Ik ga mij alleen focussen op job story 1.
 
-> Bekijk de [requirements](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements) die ik heb bedacht bij de jobstories.
+> Bekijk de [Requirement list](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements) die ik heb bedacht bij de jobstories.
 
 ---
 

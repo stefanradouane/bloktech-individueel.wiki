@@ -2,9 +2,9 @@
 
 -   [🏠 Home](https://github.com/stefanradouane/bloktech-individueel/wiki/)
 
-## Concept
+## Concept // AF
 
--   [💡 Ideas & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
+-   [💡 Ideeën & Concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
 -   [👤 Doelgroep](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
 -   [🗣️ Job Stories](https://github.com/stefanradouane/bloktech-individueel/wiki/story)
 -   [🔑 Requirement list](https://github.com/stefanradouane/bloktech-individueel/wiki/requirements)

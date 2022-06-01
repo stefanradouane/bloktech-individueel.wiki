@@ -8,7 +8,7 @@ Om mijn concept te visualiseren heb ik eerst een lo-fi wireframe gemaakt van pap
 
 ## Hi-Fi wireframe
 
-<img width="650" alt="hi-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422748-8bd8bcb7-1eb5-42c1-aa8a-ed4052ecc485.png">
+<img width="650" alt="hi-fi-wireframe" src="https://user-images.githubusercontent.com/94455025/171422748-8bd8bcb7-1eb5-42c1-aa8a-ed4052ecc485.png"><br>
 
 > Na het maken van de wireframes heb ik een [Stijlguide](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 
