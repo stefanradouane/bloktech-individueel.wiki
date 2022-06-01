@@ -79,3 +79,4 @@ exports.default betekend dat het wordt toegevoegd aan het default command van gu
 -   Bron: [gulp-sass](https://www.npmjs.com/package/gulp-sass)
 -   Bron: [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
 -   Bron: [gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)
+-   Bron: [Video gulpfile](https://www.youtube.com/watch?v=5Qm1awYyVtI)

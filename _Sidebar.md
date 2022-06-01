@@ -11,14 +11,14 @@
 -   [🖥️ Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)
 -   [📐 Design & Styling](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
 
-## Configuration
+## Configuration // AF
 
 -   [🗂️ Version Control](https://github.com/stefanradouane/bloktech-individueel/wiki/git)
 -   [💬 Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/local)
--   [🧮 Terminal//](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
--   [🎗️ Linters and Formatters//](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
--   [📡 Deployment//](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
--   [🏗️ Buildtools//](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
+-   [🧮 Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
+-   [🎗️ Linters and Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
+-   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
+-   [🏗️ Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
 
 ## Server-side //
 
