@@ -79,7 +79,7 @@ Naast ESLint heb ik ook JSHint onderzocht en mijn mening is gevormd na het lezen
 
 ## Formatters
 
-Een formatter maakt je code dus consistent en duidelijk leesbaar, ik heb op [Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/build) al geschreven dat ik 'Prettier' heb gebruikt als formatter. Ik heb naast 'Prettier' ook 'Beatify' gedownload, alleen vind ik dat prettier fijner werkt. Je kan makkelijk in het settings.json bestand aangeven welke instellingen je wilt gebruiken voor de formatter. Dit is daarom ook de reden dat ik 'Prettier' fijner vind werken. De volgende regels code in het settings.json bestand zorgt ervoor dat de code automatisch wordt geformatteerd als je de pagina opslaat.
+Een formatter maakt je code dus consistent en duidelijk leesbaar, ik heb op [Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/build) al geschreven dat ik 'Prettier' heb gebruikt als formatter. Ik heb naast 'Prettier' ook 'Beatify' gedownload, alleen vind ik dat prettier fijner werkt. Je kan makkelijk in het settings.json bestand van 'Visual Studio Code' aangeven welke instellingen je wilt gebruiken voor de formatter. Dit is daarom ook de reden dat ik 'Prettier' fijner vind werken. De volgende regels code in het settings.json bestand zorgt ervoor dat de code automatisch wordt geformatteerd als je de pagina opslaat.
 
 ```JSON
 {
