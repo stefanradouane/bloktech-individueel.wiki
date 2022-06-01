@@ -1,7 +1,26 @@
 # Requirements List
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+Bij de job stories heb ik requirements bedacht. Ik heb de requirements opgesplits in MoSCows.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+## MoSCoW
+
+### Must Have's
+
+-   Gemakkelijk muziek opslaan.
+-   Gelikede muziek later terugvinden.
+
+### Should Have's
+
+-   Muziek afwijzen.
+-   Kort fragment beluisteren.
+
+### Could Have's
+
+-   Gemakkelijk muziek verwijderen uit de 'likelijst'.
+-   Meer informatie over het nummer.
+-   Gedislikede nummer weergeven
+-   Account maken
+
+---
+
+Na het maken van de requirement list ben ik begonnen met het uitwerken van schermen dit is te bekijken bij [Interface](https://github.com/stefanradouane/bloktech-individueel/wiki/interface)

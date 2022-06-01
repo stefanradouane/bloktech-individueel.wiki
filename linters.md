@@ -1,8 +1,57 @@
-# Linters
+# Linters & Formatters
 
-Write about how you implemented linters and how you researched them.
+Linters zijn er om je code te verbeteren, een linter analyseert de broncode en is op zoek naar problemen. Het voordeel van een linter is dat je minder fouten maakt & leesbare code schrijft. Linters werken goed samen met formatters, een formatter maakt je code consistent en duidelijk leesbaar het veranderd bijvoorbeeld alle spaties hetzelfde of het maakt alle quotes hetzelfde.
 
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+## Linter
+
+### ESLint
+
+Ik heb deze linter gedownload met npm. Ik heb het opgeslagen als devDependency, omdat je ESLint alleen maar gebruikt om de code te analyseren.
+
+```zs
+npm install eslint --save-dev
+```
+
+Om ESLint te configureren heb ik twee bestanden aangemaakt, dit zijn .eslintignore & .eslintrc.json.
+
+#### .eslintignore
+
+Dit bestand maak je om te zorgen dat dat eslint niet ik elke node_module en map gaat kijken en je niet 7000 errors terug krijgt. Ik heb de volgende regels aan dit bestand toegevoegd:
+
+```
+// .eslintignore file
+/node_modules
+```
+
+#### .eslintrc.json
+
+In dit bestand heb ik de regels van ESLint bepaald. Deze zijn regels zijn bijvoorbeeld alleen maar dubbele quotes & altijd alinea's. Ik heb hieronder een screenshot gezet van het complete bestand.
+
+<!-- Foto .eslintrc.json -->
+
+### JSHint
+
+Naast ESLint heb ik ook JSHint onderzocht en mijn mening is gevormd na het lezen van een artikel op testim. In dit artikel wordt beschreven dat ESlint gemakkelijker in te stellen is, en dat de foutmeldingen gemakkelijker te begrijpen zijn en dat je de foutberichten van JSHint moet ontleden. ESLint maakt duidelijk welke problemen het heeft met je code, en het is gemakkelijker in te stellen. ESLint is ook de meest populaire bibliotheek voor codelinting binnen de bredere JavaScript-gemeenschap. Meer projecten vertrouwen erop en veel meer mensen downloaden het per week dan JSHint [aldus testim](testim.io/blog/eslint-vs-jshint/)
+
+## Formatters
+
+Een formatter maakt je code dus consistent en duidelijk leesbaar, ik heb op [Text Editor](https://github.com/stefanradouane/bloktech-individueel/wiki/build) al geschreven dat ik 'Prettier' heb gebruikt als formatter. Ik heb naast 'Prettier' ook 'Beatify' gedownload, alleen vind ik dat prettier fijner werkt. Je kan makkelijk in het settings.json bestand aangeven welke instellingen je wilt gebruiken voor de formatter. Dit is daarom ook de reden dat ik 'Prettier' fijner vind werken. De volgende regels code in het settings.json bestand zorgt ervoor dat de code automatisch wordt geformatteerd als je de pagina opslaat.
+
+```JSON
+// settings.json
+{
+    "editor.formatOnSave": true,
+    "prettier.tabWidth": 4,
+    "prettier.useTabs": true
+}
+```
+
+Naast de instellingen in het settings.json bestand kan je ook een .prettierrc bestand maken. Dit bestand zorgt ervoor dat iedereen die ook prettier gebruikt en werkt aan mijn project, dezelfde instellingen overneemt van prettier. De volgende regels code staan in dit bestand:
+
+```JSON
+// .prettierrc
+{
+  "tabWidth": 4,
+  "useTabs": true
+}
+```

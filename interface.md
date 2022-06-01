@@ -1,9 +1,15 @@
 # Interface
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
+Om mijn concept te visualiseren heb ik eerst een lo-fi wireframe gemaakt van papieren schetsen. Dit heeft mij een duidelijk beeld gegeven van hoe ik de app voor ogen heb. Na het maken van de papieren schetsen heb ik in miro hi-fi wireframe gemaakt. Uiteindelijk heb ik de app ook gemaakt aan de hand van dit hi-fi wireframe.
 
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
+## Lo-Fi wireframe
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
+<!-- Image Lo-fi-->
+
+## Hi-Fi wireframe
+
+<!-- Image hifi -->
+
+---
+
+Na het maken van de wireframes heb ik een [Stijlguide](https://github.com/stefanradouane/bloktech-individueel/wiki/design)
