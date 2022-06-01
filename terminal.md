@@ -11,10 +11,10 @@ Je kan de terminal ook stylen, dit kan je doen via een .zshrc bestand, dit besta
 ZSH_THEME="fino"
 ```
 
-Oude style terminal
+### Oude style terminal
 <img width="572" alt="Schermafbeelding 2022-05-09 om 16 34 10" src="https://user-images.githubusercontent.com/94455025/171462494-6292da87-7c3d-400b-8ea9-d1f3124614eb.png"><br>
 
-Oude style terminal
+### Nieuwe style terminal
 <img width="572" alt="Schermafbeelding 2022-05-10 om 12 31 54" src="https://user-images.githubusercontent.com/94455025/171462508-3f27f338-4106-4963-aa77-3970e0056423.png">
 
 
