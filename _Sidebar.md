@@ -2,7 +2,7 @@
 
 -   [🏠 Home](https://github.com/stefanradouane/bloktech-individueel/wiki/)
 
-## Concept //
+## Concept // GetBron
 
 -   [💡 Ideas & Concept /](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
 -   [👤 Doelgroep /](https://github.com/stefanradouane/bloktech-individueel/wiki/audience)
@@ -18,11 +18,13 @@
 -   [🧮 Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
 -   [🎗️ Linters and Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
 -   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
+-   [Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
 
 ## Server-side //
 
 -   [🗄️ Templating engine /](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
 -   [⚙️ Database structure /](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
+-   [⚙️ Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
 
 ## Client-side
 

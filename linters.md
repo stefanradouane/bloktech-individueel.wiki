@@ -31,7 +31,7 @@ In dit bestand heb ik de regels van ESLint bepaald. Deze zijn regels zijn bijvoo
 
 ### JSHint
 
-Naast ESLint heb ik ook JSHint onderzocht en mijn mening is gevormd na het lezen van een artikel op testim. In dit artikel wordt beschreven dat ESlint gemakkelijker in te stellen is, en dat de foutmeldingen gemakkelijker te begrijpen zijn en dat je de foutberichten van JSHint moet ontleden. ESLint maakt duidelijk welke problemen het heeft met je code, en het is gemakkelijker in te stellen. ESLint is ook de meest populaire bibliotheek voor codelinting binnen de bredere JavaScript-gemeenschap. Meer projecten vertrouwen erop en veel meer mensen downloaden het per week dan JSHint [aldus testim](testim.io/blog/eslint-vs-jshint/)
+Naast ESLint heb ik ook JSHint onderzocht en mijn mening is gevormd na het lezen van een artikel op testim. In dit artikel wordt beschreven dat ESlint gemakkelijker in te stellen is, en dat de foutmeldingen gemakkelijker te begrijpen zijn en dat je de foutberichten van JSHint moet ontleden. ESLint maakt duidelijk welke problemen het heeft met je code, en het is gemakkelijker in te stellen. ESLint is ook de meest populaire bibliotheek voor codelinting binnen de bredere JavaScript-gemeenschap. Meer projecten vertrouwen erop en veel meer mensen downloaden het per week dan JSHint aldus testim
 
 ## Formatters
 
