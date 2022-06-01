@@ -1,4 +1,4 @@
-# 👤 Audience
+# 👤 Doelgroep
 
 De doelgroep voor wie ik ga ontwerpen zijn mensen die van muziek houden, en nieuwe muziek willen horen. En dat gefocust op de luisteraars tussen de 20 en 30, omdat uit een brits onderzoek is gebleken dat meer dan de helft van de ondervraagden vast zit in een muzikale sleur en alleen maar dezelfde muziek luisteren. Daarnaast kwam uit dit onderzoek dat de topleeftijd voor het ontdekken van muziek 24 jaar oud is. Na deze leeftijd lijkt het alsof het vermogen van mensen afneemt om de muziektrends bij te houden.
 Daarnaast heb ik aan mijn vrienden gevraagd wat zij graag zouden willen zien in een muziek matching app. Ik kreeg hierop als antwoord, dat ze graag muziek zouden kunnen liken, maar ook disliken. Daarnaast kreeg ik ook als antwoord dat ze graag een account zouden willen aanmaken, zodat ze de gegevens kunnen opslaan en later terug kunnen halen.
