@@ -20,7 +20,7 @@ Ik heb alle standaard thema's die Visual Studio Code heeft te bieden geprobeerd,
 
 Ik heb niks gedaan met de instellingen van het font, ik heb de instellingen doorgenomen vond het wel prima zo.
 
-<img width="639" alt="Schermafbeelding 2022-05-09 om 10 15 11" src="https://user-images.githubusercontent.com/94455025/171413161-65f7f750-7a43-483b-82a1-b369a9664ebe.png">
+<img width="400" alt="Schermafbeelding 2022-05-09 om 10 15 11" src="https://user-images.githubusercontent.com/94455025/171413161-65f7f750-7a43-483b-82a1-b369a9664ebe.png">
 
 ### Brackets
 
