@@ -34,5 +34,4 @@ De structuur van deze database is 1 object van de huidige toplijst. Deze collect
         "name": "toplist"
     }
 ]
-``
 ```
