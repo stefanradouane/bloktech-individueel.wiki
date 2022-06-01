@@ -49,3 +49,17 @@ Video toturial = https://www.youtube.com/watch?v=Lq5Sg-n6G6U&t=320s
 ### Linters & Formatters
 
 bron testim = https://testim.io/blog/eslint-vs-jshint/
+
+bron ESLint
+
+bron JSHint
+
+bron Prettier
+
+bron beautify.
+
+### Deployment
+
+bron digitalocean = https://www.digitalocean.com/
+bron heroku = https://www.heroku.com/what
+bron heroku vs digitalocean = https://blog.back4app.com/digitalocean-vs-heroku/

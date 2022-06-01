@@ -18,7 +18,7 @@
 -   [🧮 Terminal](https://github.com/stefanradouane/bloktech-individueel/wiki/terminal)
 -   [🎗️ Linters and Formatters](https://github.com/stefanradouane/bloktech-individueel/wiki/linters)
 -   [📡 Deployment](https://github.com/stefanradouane/bloktech-individueel/wiki/deployment)
--   [Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
+-   [🏗️ Buildtools](https://github.com/stefanradouane/bloktech-individueel/wiki/build)
 
 ## Server-side //
 

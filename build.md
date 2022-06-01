@@ -1,4 +1,4 @@
-# 🦾 Build Tools
+# 🏗️ Build Tools
 
 In dit project heb ik geleerd over SCSS en dat je dit kan omzetten met een build tool naar een css bestand. Ik heb voor mijn project de css geschreven in een .scss bestand en heb dit met **_gulp_** omgezet naar een css bestand. Om dit te laten werken heb ik een gulpfile.js gemaakt. In dit bestand heb ik een functie geschreven die style.scss omzet in css bestand en dat constant aan het checken is of er een 'save' wordt gemaakt.
 
