@@ -1,9 +1,6 @@
-👋
+# Welkom bij mijn wiki!
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
-
-We highly recommend you to create your own wiki in a **separate repository and copy this wiki to your local wiki** and write markdown with the comfort of your code editor instead of editing straight in the browser.
-
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
-
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+<p align="center">
+  <img width="70%" src="https://user-images.githubusercontent.com/94455025/171407872-7de9a90a-4397-45b1-a03c-f62cccba2cb6.png" />
+</p>
+Dit is de wiki die ik heb gemaakt voor project tech. Mijn concept gaat over Sounder, de app om muziek te ontdekken. Met deze app kun je categorieen selecteren en op basis van deze categorieen muziek ophalen. Om te beginnen heb ik ideeen moeten bedenken, ik heb dit gedocumenteerd in [Ideeën & concept](https://github.com/stefanradouane/bloktech-individueel/wiki/concept)
