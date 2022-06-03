@@ -16,6 +16,9 @@ Dus als javascript is uitgeschakeld dan wordt alleen de toplijst uit de database
 <a onclick="document.location.href='/start'" class="noJs">
 ```
 
+<img width="116" alt="Schermafbeelding 2022-06-04 om 00 33 15" src="https://user-images.githubusercontent.com/94455025/171962968-aea5b01a-eb19-4b3b-92ed-fba222fa573a.png">
+
+
 Als javascript nu uitgeschakeld is dan doet de link niks.
 
 ## Toevoegen van een <noscript>
@@ -43,7 +46,12 @@ Ik heb dus ook een <noscript> toegevoegd in deze tag heb ik een <style> aangemaa
 
 ## Audio tag
 
-Op de ontdek pagina staat een <audio> als javascript niet beschikbaar, dan wordt de <source> ingevuld door het 'preview_url' dat uit de database wordt opgehaald. Mocht javascript wel beschikbaar zijn dan wordt er een complete custom player getoont. De custom player ziet er zo uit.
+Op de ontdek pagina staat een <audio> als javascript niet beschikbaar, dan wordt de <source> ingevuld door het 'preview_url' dat uit de database wordt opgehaald. Mocht javascript wel beschikbaar zijn dan wordt er een complete custom player getoont. De custom player ziet er zo uit naast de normale player:
+
+<img width="400" alt="Schermafbeelding 2022-06-04 om 00 34 26" src="https://user-images.githubusercontent.com/94455025/171963018-a81f85ab-641e-497d-8095-ede4952997bf.png">
+
+<img width="400" alt="Schermafbeelding 2022-06-04 om 00 34 03" src="https://user-images.githubusercontent.com/94455025/171963008-bab6482e-71d3-42ee-8d90-1bf7e085c1e2.png">
+
 
 Dit is de code van de custom player:
 
@@ -256,6 +264,8 @@ function showNotification(e) {
 ## Notificaties
 
 Tot slot is de laatste enhancement de notificatie, ik gebruik hier voor de 'Notification API', hoe ik deze API gebruik leg ik uit bij [API's research](https://github.com/stefanradouane/bloktech-individueel/wiki/api). De enhancement van deze API is dat er een extra form van feedback wordt gestuurd naar de gebruiker. Mocht je spotify uitgeschakeld hebben werkt de app nogsteeds, alleen krijg je geen notificaties.
+
+<img width="384" alt="Schermafbeelding 2022-06-04 om 00 30 11" src="https://user-images.githubusercontent.com/94455025/171963081-76396b28-202b-4caa-a69f-3c836cbb57f1.png">
 
 ---
 
