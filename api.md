@@ -95,8 +95,9 @@ Tot slot zijn er ook twee verschillende 'showNotification' functies. Beide funct
 
 
 **Notificatie van nummer verwijderen uit likes/dislikes**<br>
-<img width="350" alt="Schermafbeelding 2022-06-04 om 00 31 33" src="https://user-images.githubusercontent.com/94455025/171963243-473557ff-12d0-4352-8577-80224a8d1418.png">
 <img width="350" alt="Schermafbeelding 2022-06-04 om 00 30 57" src="https://user-images.githubusercontent.com/94455025/171963240-a6de4521-4d1b-458f-8f73-70068a6824e2.png">
+<img width="350" alt="Schermafbeelding 2022-06-04 om 00 31 33" src="https://user-images.githubusercontent.com/94455025/171963243-473557ff-12d0-4352-8577-80224a8d1418.png">
+
 
 
 ## Third party API
