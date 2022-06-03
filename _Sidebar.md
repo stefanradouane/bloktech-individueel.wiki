@@ -28,10 +28,5 @@
 
 ## Client-side // Front-End Development
 
--   [🍰 Progressive Enhancement/](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
--   [🔌 API's research/](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
--   [🧩 Client-side Component/](https://github.com/stefanradouane/bloktech-individueel/wiki/component)
-
-## Meta // Samenvatting project
-
--   [Process/](https://github.com/stefanradouane/bloktech-individueel/wiki/process)
+-   [🍰 Progressive Enhancement](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
+-   [🔌 API's research](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
