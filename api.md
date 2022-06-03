@@ -90,13 +90,13 @@ function showNotification(e) {
 Tot slot zijn er ook twee verschillende 'showNotification' functies. Beide functies lijken op elkaar maar werkt net iets anders. Op de ontdek pagina staat 1 nummer waardoor je track kan gebruiken om alle variabelen in te vullen en zo een melding te versturen. De tweede 'showNotification' functie staat op de pagina van likes en dislikes. Op deze pagina staan meer dan 1 track, hierom kan ik track niet gebruiken om alle variabelen in te vullen en moet ik de gegevens halen uit het event van de klik. De notificaties zien er als volgt uit:
 
 **Notificatie van nummer toevoegen aan likes/dislikes:**<br>
-<img width="450" alt="Schermafbeelding 2022-06-04 om 00 30 11" src="https://user-images.githubusercontent.com/94455025/171963216-89550a8b-45e8-47bf-962d-d368220cc11f.png">
-<img width="450" alt="Schermafbeelding 2022-06-04 om 00 30 20" src="https://user-images.githubusercontent.com/94455025/171963220-677c59ca-2f0e-4a8e-a411-419cde75737b.png">
+<img width="350" alt="Schermafbeelding 2022-06-04 om 00 30 11" src="https://user-images.githubusercontent.com/94455025/171963216-89550a8b-45e8-47bf-962d-d368220cc11f.png">
+<img width="350" alt="Schermafbeelding 2022-06-04 om 00 30 20" src="https://user-images.githubusercontent.com/94455025/171963220-677c59ca-2f0e-4a8e-a411-419cde75737b.png">
 
 
 **Notificatie van nummer verwijderen uit likes/dislikes**<br>
-<img width="450" alt="Schermafbeelding 2022-06-04 om 00 31 33" src="https://user-images.githubusercontent.com/94455025/171963243-473557ff-12d0-4352-8577-80224a8d1418.png">
-<img width="450" alt="Schermafbeelding 2022-06-04 om 00 30 57" src="https://user-images.githubusercontent.com/94455025/171963240-a6de4521-4d1b-458f-8f73-70068a6824e2.png">
+<img width="350" alt="Schermafbeelding 2022-06-04 om 00 31 33" src="https://user-images.githubusercontent.com/94455025/171963243-473557ff-12d0-4352-8577-80224a8d1418.png">
+<img width="350" alt="Schermafbeelding 2022-06-04 om 00 30 57" src="https://user-images.githubusercontent.com/94455025/171963240-a6de4521-4d1b-458f-8f73-70068a6824e2.png">
 
 
 ## Third party API
