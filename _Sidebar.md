@@ -26,7 +26,7 @@
 -   [⚙️ Database structure](https://github.com/stefanradouane/bloktech-individueel/wiki/database)
 -   [🌐 Methods](https://github.com/stefanradouane/bloktech-individueel/wiki/methods)
 
-## Client-side // Front-End Development
+## Client-side
 
 -   [🍰 Progressive Enhancement](https://github.com/stefanradouane/bloktech-individueel/wiki/enhancement)
 -   [🔌 API's research](https://github.com/stefanradouane/bloktech-individueel/wiki/api)
